@@ -1,0 +1,8 @@
+{
+  "name": "Love Gift for Basma",
+  "description": "A beautiful, romantic gift website for Basma with interactive love notes, animated cute cats, a relationship timeline clock, romantic background music, and a word-reordering heart-puzzle entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
